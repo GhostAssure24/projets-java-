@@ -37,4 +37,14 @@ public class Livre {
     public void setIsbn(String isbn) {
         this.isbn = isbn;
     }
+
+
+    public void affiche() {
+        System.out.println();
+        String s = "Livre{" +
+                "titre='" + titre + '\'' +
+                ", auteur='" + auteur + '\'' +
+                ", isbn='" + isbn + '\'' +
+                '}';
+    }
 }
