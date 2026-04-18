@@ -18,7 +18,8 @@ public class Lecteur {
     }
 
     public void setNom(String nom) {
-        this.nom = nom;
+        this.nom = nom; .
+
     }
 
     public String getPrenom() {
