@@ -1,9 +1,10 @@
 package Principale;
 
-import View.PersonneFrom;
-import entites.*;
+import entites.CompteEpargne;
+import entites.ComptePayant;
+import entites.CompteSimple;
+import entites.Personne;
 
-import javax.swing.*;
 import java.util.Date;
 
 public class Main {
